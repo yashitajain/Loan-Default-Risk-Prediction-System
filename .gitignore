@@ -1,0 +1,49 @@
+# 🔐 Environment variables
+
+.env
+.env.*
+
+# 📁 Data files (ignore raw datasets)
+
+data/
+*.csv
+*.xlsx
+*.parquet
+
+# 🧠 Model artifacts (optional: keep if you want to share)
+
+models/
+*.pkl
+*.joblib
+
+# 🐍 Python cache
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+
+# 🧪 Jupyter Notebook checkpoints
+
+.ipynb_checkpoints/
+
+# 🖥️ Virtual environments
+
+venv/
+env/
+.venv/
+
+# 🧰 IDE / Editor files
+
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# 📦 Logs
+
+*.log
+
+# 🔑 API keys / secrets
+
+secrets.json
