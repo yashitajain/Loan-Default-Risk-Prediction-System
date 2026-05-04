@@ -1,4 +1,4 @@
-# Loan-Default-Risk-Prediction-System
+
 # 💳 AI-Powered Fraud Detection System
 
 An end-to-end AI application that combines **machine learning (XGBoost)** with **LLM-based explanations** to detect and interpret fraudulent financial transactions.
